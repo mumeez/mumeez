@@ -11,15 +11,16 @@ The lighthouse above is El Faro in Mazatlán. It lights up on the Mumeez homepag
 
 ### On the Mac
 
-**[Diver](https://github.com/mumeez/Diver)** · Arrange folders side by side and peek inside files without leaving the keyboard.<br>
-**[Seeker](https://github.com/mumeez/Seeker)** · Write Markdown, read books, and keep notes in the margins of a virtual Bible.
+<img src="./assets/diver-icon.png" width="36" height="36" align="center" alt=""> **[Diver](https://github.com/mumeez/Diver)** · Arrange folders side by side and peek inside files without leaving the keyboard.
+
+<img src="./assets/seeker-icon.png" width="36" height="36" align="center" alt=""> **[Seeker](https://github.com/mumeez/Seeker)** · Write Markdown, read books, and keep notes in the margins of a virtual Bible.
 
 ### On the job site
 
-**[Bidder](https://github.com/mumeez/Estimate-Engine)** · Turn room measurements, material prices, and labor into a client proposal.
+<img src="./assets/bidder-icon.png" width="36" height="36" align="center" alt=""> **[Bidder](https://github.com/mumeez/Estimate-Engine)** · Turn room measurements, material prices, and labor into a client proposal.
 
 ### In your pocket
 
-**[Loner](https://github.com/mumeez/mumeez-Loner)** · A five-button e-ink reader and Markdown writer built around a microSD card.
+<img src="./assets/loner-icon.svg" width="36" height="36" align="center" alt=""> **[Loner](https://github.com/mumeez/mumeez-Loner)** · A five-button e-ink reader and Markdown writer built around a microSD card.
 
 [See the apps](https://mumeez.org) · [Read the guides](https://mumeez.org/docs)
