@@ -17,7 +17,7 @@ The lighthouse above is El Faro in Mazatlán. It lights up on the Mumeez homepag
 
 ### On the job site
 
-<img src="./assets/bidder-icon.png" width="36" height="36" align="center" alt=""> **[Bidder](https://github.com/mumeez/Estimate-Engine)** · Turn room measurements, material prices, and labor into a client proposal.
+<img src="./assets/bidder-icon.png" width="36" height="36" align="center" alt=""> **[Bidder](https://github.com/mumeez/Bidder)** · Turn room measurements, material prices, and labor into a client proposal.
 
 ### In your pocket
 
