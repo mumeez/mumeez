@@ -15,6 +15,8 @@ The lighthouse above is El Faro in Mazatlán. It lights up on the Mumeez homepag
 
 <img src="./assets/seeker-icon.png" width="36" height="36" align="center" alt=""> **[Seeker](https://github.com/mumeez/Seeker)** · Write Markdown, read books, and keep notes in the margins of a virtual Bible.
 
+<img src="./assets/flapper-icon.png" width="36" height="36" align="center" alt=""> **[Flapper](https://github.com/mumeez/Flapper)** · Watch your Mac on a mechanical split-flap departure board, in the menu bar, or in the terminal.
+
 ### On the job site
 
 <img src="./assets/bidder-icon.png" width="36" height="36" align="center" alt=""> **[Bidder](https://github.com/mumeez/Bidder)** · Turn room measurements, material prices, and labor into a client proposal.
